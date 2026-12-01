@@ -1,0 +1,1142 @@
+[
+ {
+  "pnl": 32.020998,
+  "trades": 62,
+  "max_dd": 0.023039002856889975,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 32.020998,
+  "trades": 62,
+  "max_dd": 0.023039002856889975,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 31.765589,
+  "trades": 62,
+  "max_dd": 0.02304483451743642,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 31.765589,
+  "trades": 62,
+  "max_dd": 0.02304483451743642,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.859801,
+  "trades": 62,
+  "max_dd": 0.02306553986608768,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.822842,
+  "trades": 62,
+  "max_dd": 0.023066385499528927,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.604392,
+  "trades": 62,
+  "max_dd": 0.023071384970235583,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.575967,
+  "trades": 62,
+  "max_dd": 0.023072035667260158,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.567433,
+  "trades": 62,
+  "max_dd": 0.02307223103232775,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.539008,
+  "trades": 62,
+  "max_dd": 0.023072881777077937,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.320558,
+  "trades": 62,
+  "max_dd": 0.02307788406452798,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 30.283599,
+  "trades": 62,
+  "max_dd": 0.02307873060335899,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.372569,
+  "trades": 62,
+  "max_dd": 0.023099617222453257,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.372569,
+  "trades": 62,
+  "max_dd": 0.023099617222453257,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.343898,
+  "trades": 61,
+  "max_dd": 0.02310027515829287,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 30,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.268789,
+  "trades": 59,
+  "max_dd": 0.023101998920914805,
+  "params": {
+   "trail": 40,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.11716,
+  "trades": 62,
+  "max_dd": 0.02310547961283429,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 29.11716,
+  "trades": 62,
+  "max_dd": 0.02310547961283429,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.61641,
+  "trades": 61,
+  "max_dd": 0.02311698194345567,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 5,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.541301,
+  "trades": 59,
+  "max_dd": 0.023118708200422076,
+  "params": {
+   "trail": 50,
+   "rot_every": 40,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 5,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.327344,
+  "trades": 53,
+  "max_dd": 0.02312362706410309,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.327344,
+  "trades": 53,
+  "max_dd": 0.02312362706410309,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.327344,
+  "trades": 53,
+  "max_dd": 0.02312362706410309,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.327344,
+  "trades": 53,
+  "max_dd": 0.02312362706410309,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.07146,
+  "trades": 53,
+  "max_dd": 0.023129512577266788,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 8,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.07146,
+  "trades": 53,
+  "max_dd": 0.023129512577266788,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 8,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.07146,
+  "trades": 53,
+  "max_dd": 0.023129512577266788,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 28.07146,
+  "trades": 53,
+  "max_dd": 0.023129512577266788,
+  "params": {
+   "trail": 50,
+   "rot_every": 60,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 10,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 27.516291,
+  "trades": 62,
+  "max_dd": 0.025745390892882088,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 5,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 27.516291,
+  "trades": 62,
+  "max_dd": 0.025745390892882088,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 30,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 5,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 27.260882,
+  "trades": 62,
+  "max_dd": 0.025751917921929907,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 8,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 5,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ },
+ {
+  "pnl": 27.260882,
+  "trades": 62,
+  "max_dd": 0.025751917921929907,
+  "params": {
+   "trail": 30,
+   "rot_every": 90,
+   "rot_gain": 12,
+   "rot_pull": 12,
+   "rot_timeout": 20,
+   "reenter": 10,
+   "entry_score": 0,
+   "cooldown": 5,
+   "rot_abandon": 120,
+   "rot_rescore": -10,
+   "chunks": 10,
+   "rot_chunks": 5
+  }
+ }
+]
